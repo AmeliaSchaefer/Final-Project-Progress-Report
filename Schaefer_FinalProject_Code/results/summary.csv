@@ -1,0 +1,22 @@
+file,folder,rat,genotype,condition,sex,cohort,units,n_trials,n_rejected,single_trial_sd_uV,noise_of_average_uV
+Figure 2/APP_01_hh.csv,Figure 2,APP_01,AppH,untrained,,aged,volts -> uV,514,0,0.4149025813084521,0.01781181048745862
+Figure 2/APP_04_ss.csv,Figure 2,APP_04,AppS,untrained,,aged,volts -> uV,514,7,0.49249982584157953,0.02407198078810588
+Figure 2/APP_05_hh.csv,Figure 2,APP_05,AppH,untrained,,aged,volts -> uV,514,14,0.5061628896848862,0.02674439610206427
+Figure 2/APP_06_ss.csv,Figure 2,APP_06,AppS,untrained,,aged,volts -> uV,514,1,0.4494539372918404,0.021038124857278274
+Figure 2/APP_102_ss.csv,Figure 2,APP_102,AppS,untrained,,aged,volts -> uV,514,0,0.4527000311030897,0.019619680491953558
+Figure 2/APP_105-hh.csv,Figure 2,APP_105,AppH,untrained,,aged,volts -> uV,514,6,0.4701550680408858,0.017169866775612854
+Figure 3/APP_33_pretraining_ss.csv,Figure 3,APP_33,AppS,pre,,young,volts -> uV,514,1,0.4132031336450235,0.016164608122640416
+Figure 3/APP_35_pretraining_ss.csv,Figure 3,APP_35,AppS,pre,,young,volts -> uV,514,4,0.4083403350231363,0.020408734409255995
+Figure 3/APP_43_pretraining_ss.csv,Figure 3,APP_43,AppS,pre,,young,volts -> uV,514,1,0.44319369384523005,0.02281424573012747
+Figure 3/APP_44_pretraining_ss.csv,Figure 3,APP_44,AppS,pre,,young,volts -> uV,514,1,0.4443113683400211,0.019289567895452935
+Figure 3/APP_50_pretraining_hh.csv,Figure 3,APP_50,AppH,pre,,young,volts -> uV,514,1,0.43756859609922155,0.01845324507913895
+Figure 3/APP_53_pretraining_hh.csv,Figure 3,APP_53,AppH,pre,,young,volts -> uV,514,0,0.4265048411346615,0.01942051815381574
+Figure 4/APP_33_ss_post6weeks.csv,Figure 4,APP_33,AppS,post_6weeks,,young,volts -> uV,514,0,0.5288324095655622,0.02048121245092527
+Figure 4/APP_33_ss_post9months.csv,Figure 4,APP_33,AppS,post_9months,,young,volts -> uV,514,0,0.5898750319672158,0.025904150133245187
+Figure 4/APP_33_ss_posttraining.csv,Figure 4,APP_33,AppS,post,,young,volts -> uV,514,1,0.43954004547064357,0.018874234739008188
+Figure 4/APP_53_hh_posttraining.csv,Figure 4,APP_53,AppH,post,,young,volts -> uV,514,0,0.4341546299251901,0.02060961019008007
+Supplemental Figure 1/PSEN1_LF_01_Female.csv,Supplemental Figure 1,PSEN1_LF_01_Female,Psen1_LF,untrained,F,,volts -> uV,514,2,0.4256594414388088,0.016104597718609774
+Supplemental Figure 1/PSEN1_LF_01_Male.csv,Supplemental Figure 1,PSEN1_LF_01_Male,Psen1_LF,untrained,M,,volts -> uV,514,3,0.3859324018955652,0.01802946368497601
+Supplemental Figure 1/PSEN1_LF_02_Female.csv,Supplemental Figure 1,PSEN1_LF_02_Female,Psen1_LF,untrained,F,,volts -> uV,514,0,0.41735648396294844,0.01986689622748647
+Supplemental Figure 1/PSEN1_LF_02_Male.csv,Supplemental Figure 1,PSEN1_LF_02_Male,Psen1_LF,untrained,M,,volts -> uV,514,4,0.47331464810804735,0.017373698358863945
+Supplemental Figure 1/PSEN1_wildtype.csv,Supplemental Figure 1,PSEN1_wildtype,Psen1_WT,untrained,,,volts -> uV,514,1,0.45033497069887074,0.020446948219920515
